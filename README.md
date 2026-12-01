@@ -13,6 +13,5 @@ Hello, call me Mark for our first meeting, i'm new to cybersecurity and i'm just
 <br>
 <h1>The Website</h1>
 <br>
-[Open the website](FirstProject.html)
-・Diary - What i'm doing, because i want to share my experience and this is my way of coping to problems
+https://marksenvironment-cyber.github.io/Learning-Cybersecurity-But-For-GenZs/FirstProject.html
 <br>
