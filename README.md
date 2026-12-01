@@ -11,9 +11,8 @@ Hello, call me Mark for our first meeting, i'm new to cybersecurity and i'm just
 <br>
 ・Links - The things you need
 <br>
-・Information - More About the project
+<h1>The Website</h1>
 <br>
-・TOS - What you must do (TOS=Terms Of Services)
-<br>
+[Open the website](FirstProject.html)
 ・Diary - What i'm doing, because i want to share my experience and this is my way of coping to problems
 <br>
