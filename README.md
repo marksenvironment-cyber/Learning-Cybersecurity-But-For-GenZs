@@ -1,2 +1,10 @@
 # Learning-Cybersecurity-But-For-GenZs
-In this repository, i will upload lessons in cybersecurity but with an internet slang mostly used in Tiktok and instagram, i'm a beginner so don't slander me gng, ion have that much skills, but maybe i will improve this in the further future, but for now, this is my first project, but mate, you can rate it or comment to it, i'm friendly (maybe) btw
+Hello, call me Mark for our first meeting, i'm new to cybersecurity and i'm just a highschooler trying to enhance my skills in cybersecurity. But in this repo, you could download the files and then learn cybersecurity with me if you're an intern, but in this place, i'm teaching cybersecurity in a way where gen z could only understand, but it's not sacred, it's just that i'm still a teen and i'm learning cybersecurity in highschool.
+What are the things we have in these files?
+・Home - The Introduction
+・Projects - Inside are projects you can do
+・Courses - The Lessons
+・Links - The things you need
+・Information - More About the project
+・TOS - What you must do (TOS=Terms Of Services)
+・Diary - What i'm doing, because i want to share my experience and this is my way of coping to problems
