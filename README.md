@@ -1,6 +1,7 @@
 # Learning-Cybersecurity-But-For-GenZs
 Hello, call me Mark for our first meeting, i'm new to cybersecurity and i'm just a highschooler trying to enhance my skills in cybersecurity. But in this repo, you could download the files and then learn cybersecurity with me if you're an intern, but in this place, i'm teaching cybersecurity in a way where gen z could only understand, but it's not sacred, it's just that i'm still a teen and i'm learning cybersecurity in highschool.
 What are the things we have in these files?
+<br>
 ・Home - The Introduction
 ・Projects - Inside are projects you can do
 ・Courses - The Lessons
