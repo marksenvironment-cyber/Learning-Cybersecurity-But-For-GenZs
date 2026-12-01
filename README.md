@@ -13,5 +13,4 @@ Hello, call me Mark for our first meeting, i'm new to cybersecurity and i'm just
 <br>
 <h1>The Website</h1>
 <br>
-<a href="https://marksenvironment-cyber.github.io/Learning-Cybersecurity-But-For-GenZs/FirstProject.html> <img src="https://png.pngtree.com/png-clipart/20230415/original/pngtree-open-button-in-red-rounded-rectangle-shape-and-white-outline-png-image_9057935.png" width="200" height="100"></a>
-<br>
+<a href="https://marksenvironment-cyber.github.io/Learning-Cybersecurity-But-For-GenZs/FirstProject.html> click here</a>
